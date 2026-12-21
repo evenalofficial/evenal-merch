@@ -53,10 +53,10 @@ body::before {
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 112px 22px 64px;
+  padding: 96px 22px 48px;
 }
 .hero-logo {
-  width: min(292px, 64vw);
+  width: min(238px, 56vw);
   height: auto;
   transform: rotate(-2deg);
   filter: drop-shadow(0 28px 55px rgba(0,0,0,0.62));
@@ -64,7 +64,7 @@ body::before {
 }
 .hero h1 {
   font-family: 'Mrs Saint Delafield', cursive;
-  font-size: clamp(92px, 15vw, 176px);
+  font-size: clamp(72px, 12vw, 132px);
   letter-spacing: 0;
   line-height: 0.78;
   font-weight: 400;
@@ -127,12 +127,12 @@ button:hover, .button:hover { background: #fffaf5; color: #24181b; transform: tr
   .top-nav { top: 14px; }
   .nav-link { font-size: 17px; padding: 7px 16px; }
   .hero { padding-top: 96px; }
-  .hero-logo { width: min(248px, 62vw); margin-bottom: -12px; }
+  .hero-logo { width: min(196px, 52vw); margin-bottom: -12px; }
   .product { min-height: auto; padding: 72px 18px; }
   button, .button { padding: 12px 30px; }
 }
 @media (max-width: 480px) {
-  .hero h1 { font-size: 104px; }
+  .hero h1 { font-size: 82px; }
   .product h2 { font-size: 62px; }
   .product img { max-width: 100%; }
 }
